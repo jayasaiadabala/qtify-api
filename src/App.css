@@ -1,0 +1,161 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+*{
+  padding: 0%;
+  margin: 0%;
+}
+/* body{
+  background-color: black;
+} */
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+#header{
+  width: 100%;
+  height: 10vh;
+  background-color: rgb(98, 194, 1);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#header button{
+  height: 5vh;
+  background-color: black;
+  color: rgb(98, 194, 1);
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  outline: none;
+  border: none;
+  border-radius: 0.4vw;
+  padding: 10px;
+}
+
+
+#searchElement{
+  width: 35vw;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  border-radius: 0.4vw;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.414);
+}
+
+#searchElement input{
+  width: 100%;
+  height: 5vh;
+  outline: none;
+  border: none;
+}
+
+#searchElement input::placeholder{
+  text-indent: 1vw;
+  font-size: medium;
+}
+
+
+
+
+#about{
+  width: 100%;
+  height: 40vh;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#about h1{
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 2.5vw;
+}
+
+.allAlbums{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-color: black;
+  border-bottom: 1px solid rgb(98, 194, 1);
+  padding: 0 2vw;
+  cursor: pointer;
+}
+
+.allAlbums h5{
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#footer{
+  color: white;
+  background-color: black;
+  padding: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#footer h1{
+  font-size: 3vw;
+  font-weight: bolder;
+}
+
+#footer select{
+  width: 70%;
+  height: 10vh;
+  margin-top: 2vh;
+  background-color: black;
+  color: white;
+  font-size: larger;
+  font-weight: 500;
+  border: 2px solid white;
+  border-radius: 10px;
+}
+
